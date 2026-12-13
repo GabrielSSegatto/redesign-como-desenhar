@@ -5,7 +5,7 @@
 > 
 > 👉 **Site Oficial do Curso:** [comodesenhar.net](https://comodesenhar.net)
 
-## Para acessar o redesign acesse [httpps://redesign-como-desenhar.vercel.app](https://redesign-como-desenhar.vercel.app/)
+## Para acessar o redesign acesse [https://redesign-como-desenhar.vercel.app](https://redesign-como-desenhar.vercel.app/)
 
 ![Preview do Projeto](img/preview-github.png)
 
@@ -57,8 +57,15 @@ Este código é disponibilizado como **Open Source** para fins de estudo.
 
 ---
 
+---
+
+## 🇺🇸 English Summary
+
+Front-end UI/UX redesign case study of an online drawing course landing page, built with semantic HTML5, CSS3 custom properties (Light/Dark mode toggle), Bootstrap 5, and vanilla JavaScript with WebP image optimization and lazy-loaded video modals. Live demo: [redesign-como-desenhar.vercel.app](https://redesign-como-desenhar.vercel.app/).
+
+---
+
 <div align="center">
-  Desenvolvido com 💻 e ☕ por <strong>Gabriel Soares Segatto</strong>
-  
-  [LinkedIn](https://www.linkedin.com/jobs/) 
+  Desenvolvido por <strong>Gabriel Soares Segatto</strong><br>
+  <a href="https://www.gabrielssegatto.com.br/">Portfólio</a> · <a href="https://www.linkedin.com/in/gabrielssegatto/">LinkedIn</a>
 </div>
